@@ -1,0 +1,13 @@
+{
+  "name": "esahayak-gst-prototype",
+  "version": "1.0.0",
+  "description": "GST Registration: customer order + tracking, professional work tool, and launch metrics. Zero dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed.js --reset",
+    "test": "node scripts/smoke-test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
